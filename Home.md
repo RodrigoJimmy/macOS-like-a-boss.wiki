@@ -1,4 +1,4 @@
-# MacOS Like a Boos
+# MacOS Like a Boss
 
 Antes de tudo, atualize o seu MacOS. Abra a _App Store_ e verifique se há atualizações disponíveis.
 Só continue depois de ter baixado e instalado toas as atualizações.
