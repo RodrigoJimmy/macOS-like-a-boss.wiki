@@ -37,10 +37,24 @@ brew tap caskroom/cask
 Com o `brew` instalado, fica fácil de instalar qualquer aplicativo que precisarmos. Abaixo eu dividi por categorias. Não instale tudo cegamente, comece instalando somente o que é necessário, somente o que você vai usar e quando sentir falta de alguma coisa, aí sim instale o que estiver precisando.
 
 ### Utilitários para SysAdmins
+```bash
+brew cask install iterm2 bash-completion
+```
+### Utilitários para Desenvolvedores
+```bash
+brew install git
+```
 
-### Utilitários para Desenvolvedoers
+```bash
+brew cask install github-desktop slack visual-studio-code
+```
 
 ### Multimídia / Players / Codecs
+```bash
+brew cask install vlc transmission spotify kindle
+```
 
-### Social
-
+### InstantMessengers / Chats / Video Conferência
+```bash
+brew cask install telegram
+```
